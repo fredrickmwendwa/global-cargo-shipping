@@ -1,6 +1,6 @@
 # 🌍 Global Cargo Shipping Management System
 
-A **Laravel 11 + TailwindCSS** web application for managing ships, ports, crew, cargo, clients, and shipments.
+A **Laravel 12 + TailwindCSS** web application for managing ships, ports, crew, cargo, clients, and shipments.
 
 ---
 
@@ -31,7 +31,7 @@ A **Laravel 11 + TailwindCSS** web application for managing ships, ports, crew, 
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/yourusername/global-cargo-shipping.git
+git clone https://github.com/fredrickmwendwa/global-cargo-shipping.git
 cd global-cargo-shipping
 
 # 2. Install dependencies
